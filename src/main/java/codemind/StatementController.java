@@ -24,6 +24,7 @@ public class StatementController {
                     + " total " + formatter.readableTotal(s.totalCents());
         } catch (Exception e) {
             return "Error: " + e.toString();
+
         }
     }
 }
