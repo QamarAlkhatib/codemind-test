@@ -9,4 +9,13 @@ public class DiscountCalculator {
         }
         return amountCents - amountCents * percent / 100;
     }
+
+    public long addTax(long amountCents, double rate) {
+        double total = amountCents * (1 + rate);
+        return (int) total;
+    }
+
+    public double average(long totalCents, int count) {
+        return totalCents / count;
+    }
 }
