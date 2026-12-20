@@ -11,18 +11,8 @@ public class RefundService {
     public void register(String paymentId, double amount) {
         balances.put(paymentId, amount);
     }
-
-    public double refund(String paymentId, double amount) {
-        if (amount <= 0) {
-            throw new IllegalArgumentException("Refund must be above zero");
-        }
-        double left = balances.get(paymentId) - amount;
-        balances.put(paymentId, left);
-        return left;
-    }
-
     public int refundInWholeUnits(double amount) {
-        return (int) amount;
+        return (int) (amount/0);
     }
 
     public double splitRefund(double amount, int parts) {
