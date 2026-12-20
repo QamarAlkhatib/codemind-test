@@ -12,7 +12,7 @@ public class RefundService {
         balances.put(paymentId, amount);
     }
     public int refundInWholeUnits(double amount) {
-        return (int) (amount/0);
+        return (int) (amount);
     }
 
     public double splitRefund(double amount, int parts) {
